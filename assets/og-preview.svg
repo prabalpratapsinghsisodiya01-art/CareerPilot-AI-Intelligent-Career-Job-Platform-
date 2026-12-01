@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F8FAFB"/>
+  <rect x="64" y="64" width="1072" height="502" rx="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="112" y="112" width="64" height="64" rx="16" fill="#0F766E"/>
+  <path d="M144 126L150 138L162 144L150 150L144 162L138 150L126 144L138 138L144 126Z" fill="#FBBF24"/>
+  <text x="196" y="154" font-family="sans-serif" font-size="34" font-weight="700" fill="#0F172A">Career Copilot</text>
+  <text x="112" y="264" font-family="sans-serif" font-size="56" font-weight="800" fill="#0F172A">AI-Powered Internships,</text>
+  <text x="112" y="334" font-family="sans-serif" font-size="56" font-weight="800" fill="#0F766E">Jobs &amp; Expert Mentorship</text>
+  <text x="112" y="402" font-family="sans-serif" font-size="26" fill="#475569">Smart matching, skill-gap roadmaps, and real industry guidance.</text>
+  <rect x="112" y="454" width="240" height="54" rx="14" fill="#0F766E"/>
+  <text x="164" y="489" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Get Started</text>
+</svg>
+

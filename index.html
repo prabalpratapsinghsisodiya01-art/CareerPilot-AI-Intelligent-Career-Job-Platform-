@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Copilot — AI-Powered Internships, Jobs &amp; Expert Mentorship</title>
+  <meta name="description"
+    content="Career Copilot connects students with AI-matched internships, entry-level jobs, skill-gap roadmaps, and vetted industry mentors.">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Career Copilot — AI-Powered Internships, Jobs &amp; Expert Mentorship">
+  <meta property="og:description"
+    content="Analyze your skills, close gaps faster, and connect with internships and industry experts in seconds.">
+  <meta property="og:image" content="assets/og-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Career Copilot — AI Career Intelligence">
+  <meta name="twitter:description"
+    content="Smart internship matching, AI resume analysis, and 1-on-1 mentor connections.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts: Outfit (headings) & Plus Jakarta Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('cc-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. Sticky Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Career Copilot Home">
+        <img src="assets/favicon.svg" alt="" width="34" height="34" class="brand-icon">
+        <span class="brand-name">Career <span>Copilot</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link">How it works</a></li>
+          <li><a href="#audience" class="nav-link" data-nav-audience="student">For Students</a></li>
+          <li><a href="#audience" class="nav-link" data-nav-audience="expert">For Experts</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+
+        <div class="nav-actions-mobile">
+          <button type="button" class="btn btn-ghost btn-sm" data-open-login>Log in</button>
+          <a href="#cta-signup" class="btn btn-primary btn-sm">Get Started</a>
+        </div>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false"
+          title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <div class="nav-actions-desktop">
+          <button type="button" class="btn btn-ghost btn-sm" data-open-login>Log in</button>
+          <a href="#cta-signup" class="btn btn-primary btn-sm">Get Started</a>
+        </div>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+          aria-label="Open navigation menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            AI Career Intelligence for Emerging Talent
+          </p>
+
+          <h1 id="hero-heading" class="hero-title">
+            Land the right role faster with <span class="text-highlight">AI-guided clarity</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Career Copilot pairs students and recent graduates with curated internships, entry-level jobs, skill-gap
+            roadmaps, and real industry mentors—without the endless guesswork.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#cta-signup" class="btn btn-primary btn-lg" data-choose-role="student">
+              Join as Student
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" width="18" height="18">
+                <path fill-rule="evenodd"
+                  d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z"
+                  clip-rule="evenodd" />
+              </svg>
+            </a>
+            <a href="#cta-signup" class="btn btn-secondary btn-lg" data-choose-role="expert">
+              Join as Expert
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Platform highlights">
+            <div class="stat-item">
+              <strong class="stat-value">10K+</strong>
+              <span class="stat-label">Internships &amp; roles*</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-value">500+</strong>
+              <span class="stat-label">Industry mentors*</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-value">&lt; 8 sec</strong>
+              <span class="stat-label">AI-matched in seconds*</span>
+            </div>
+          </div>
+          <p class="placeholder-note">* Placeholder metrics shown for preview.</p>
+        </div>
+
+        <!-- Hero Visual: CSS/SVG App Dashboard Mockup -->
+        <div class="hero-visual" aria-label="Interactive preview of Career Copilot match dashboard">
+          <div class="hero-glow" aria-hidden="true"></div>
+
+          <article class="mock-dashboard">
+            <div class="mock-topbar">
+              <div class="mock-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mock-window-title">copilot-match-report</span>
+              <span class="mock-live-badge">Live AI Scan</span>
+            </div>
+
+            <div class="mock-match-header">
+              <div class="mock-ring-wrap">
+                <svg class="match-ring" viewBox="0 0 100 100" aria-hidden="true">
+                  <circle class="match-ring-bg" cx="50" cy="50" r="42"></circle>
+                  <circle class="match-ring-fill" cx="50" cy="50" r="42"></circle>
+                </svg>
+                <div class="match-ring-text">
+                  <strong>94%</strong>
+                  <span>Match</span>
+                </div>
+              </div>
+
+              <div class="mock-role-meta">
+                <span class="badge badge-primary">Top Recommendation</span>
+                <h2 class="mock-role-title">Applied AI Engineering Intern</h2>
+                <p class="mock-role-company">Northstar Labs · Remote · Paid</p>
+              </div>
+            </div>
+
+            <div class="mock-skills-block">
+              <div class="mock-skill-row">
+                <div class="mock-skill-label">
+                  <span>Python &amp; Data Pipelines</span>
+                  <strong>96%</strong>
+                </div>
+                <progress class="cc-progress" value="96" max="100" aria-label="Python skill match 96%"></progress>
+              </div>
+              <div class="mock-skill-row">
+                <div class="mock-skill-label">
+                  <span>SQL &amp; Model Evaluation</span>
+                  <strong>91%</strong>
+                </div>
+                <progress class="cc-progress" value="91" max="100" aria-label="SQL skill match 91%"></progress>
+              </div>
+              <div class="mock-skill-row">
+                <div class="mock-skill-label">
+                  <span>FastAPI &amp; Cloud Basics</span>
+                  <strong>84%</strong>
+                </div>
+                <progress class="cc-progress cc-progress-accent" value="84" max="100"
+                  aria-label="FastAPI skill match 84%"></progress>
+              </div>
+            </div>
+
+            <div class="mock-gap-banner">
+              <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                  clip-rule="evenodd" />
+              </svg>
+              <span>Skill-gap tip: Add <strong>Docker Compose</strong> to boost fit to 98%.</span>
+            </div>
+          </article>
+
+          <aside class="mock-floating-card" aria-label="Mentor feedback preview">
+            <img src="assets/avatar-2.svg" alt="Mentor avatar" width="40" height="40" class="floating-avatar">
+            <div>
+              <p class="floating-name">Elena Vance · Staff ML Engineer</p>
+              <p class="floating-quote">“Great API project—add latency benchmarks to stand out.”</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Features Grid (6 Cards) -->
+    <section class="features section section-alt" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Core Capabilities</p>
+          <h2 id="features-heading" class="section-title">Everything you need from first draft to signed offer</h2>
+          <p class="section-desc">
+            Six focused tools built to replace scattered spreadsheets, cold applications, and generic career advice.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3>AI Resume Analysis</h3>
+            <p>Line-by-line feedback on clarity, measurable impact, and ATS compatibility before you ever hit submit.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <h3>Smart Internship &amp; Job Matching</h3>
+            <p>Ranked opportunities aligned with your actual projects, coursework, and preferred work style—not just
+              buzzwords.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon feature-icon-accent" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M3 3v18h18"></path>
+                <path d="m19 9-5 5-4-4-3 3"></path>
+              </svg>
+            </div>
+            <h3>Skill-Gap Detection</h3>
+            <p>Spot the exact missing tools or concepts for your dream role and get a tailored weekend project plan to
+              close them.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="23"></line>
+                <line x1="8" y1="23" x2="16" y2="23"></line>
+              </svg>
+            </div>
+            <h3>Mock Interview Practice</h3>
+            <p>Rehearse technical and behavioral rounds tailored to each job description with structured rubric scoring.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon feature-icon-accent" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Mentor Connect</h3>
+            <p>Book 1-on-1 portfolio reviews, resume teardowns, and career check-ins with verified engineers, PMs, and
+              designers.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+                <path d="m9 16 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Application Tracker</h3>
+            <p>Keep every saved role, interview stage, mentor note, and follow-up deadline organized in one clean
+              workspace.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. How It Works Timeline -->
+    <section class="how-it-works section" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Simple Workflow</p>
+          <h2 id="how-heading" class="section-title">From scattered resume to confident applications in four steps</h2>
+          <p class="section-desc">
+            Designed to respect your time—no 40-page onboarding forms, just actionable insights right away.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-step reveal">
+            <div class="step-badge" aria-hidden="true">01</div>
+            <div class="step-content">
+              <h3>Create profile</h3>
+              <p>Import your resume or list your coursework, side projects, and target roles in under two minutes.</p>
+            </div>
+          </li>
+
+          <li class="timeline-step reveal">
+            <div class="step-badge" aria-hidden="true">02</div>
+            <div class="step-content">
+              <h3>AI analyses skills</h3>
+              <p>Career Copilot extracts verified competencies, benchmarks them against role rubrics, and flags quick
+                wins.</p>
+            </div>
+          </li>
+
+          <li class="timeline-step reveal">
+            <div class="step-badge" aria-hidden="true">03</div>
+            <div class="step-content">
+              <h3>Get matched</h3>
+              <p>Explore high-fit internships and entry-level roles alongside mentors who work in those exact domains.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-step reveal">
+            <div class="step-badge" aria-hidden="true">04</div>
+            <div class="step-content">
+              <h3>Apply and grow</h3>
+              <p>Refine your pitch with mock interviews, submit stronger applications, and track every stage to offer
+                day.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Dual-Audience Section -->
+    <section class="audience section section-alt" id="audience" aria-labelledby="audience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Built for Two Sides of Talent</p>
+          <h2 id="audience-heading" class="section-title">One platform, tailored workflows</h2>
+          <p class="section-desc">
+            Switch views below to see how Career Copilot empowers ambitious learners and busy industry experts alike.
+          </p>
+        </div>
+
+        <div class="audience-switcher-wrap reveal">
+          <div class="audience-tabs" role="tablist" aria-label="Select audience view">
+            <button type="button" role="tab" id="tab-student" class="audience-tab is-active" aria-selected="true"
+              aria-controls="panel-student" data-audience="student">
+              For Students
+            </button>
+            <button type="button" role="tab" id="tab-expert" class="audience-tab" aria-selected="false"
+              aria-controls="panel-expert" data-audience="expert">
+              For Industry Experts
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel 1: Students -->
+        <div id="panel-student" role="tabpanel" aria-labelledby="tab-student" class="audience-panel">
+          <div class="audience-grid">
+            <div class="audience-copy">
+              <span class="badge badge-primary">Students &amp; New Grads</span>
+              <h3>Stop applying blindly. Focus where you’re ready—and close gaps fast.</h3>
+              <p>
+                Whether you’re hunting for your first summer internship or transitioning from campus projects to
+                full-time engineering, product, or design roles, Career Copilot gives you an unfair clarity advantage.
+              </p>
+
+              <ul class="benefit-list">
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Transparent match percentages before you spend an hour tailoring an application</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Actionable bullet rewrites that highlight real outcomes over vague duties</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Direct portfolio reviews and mock interviews with practicing industry mentors</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Unified tracker so deadlines and follow-ups never slip through the cracks</span>
+                </li>
+              </ul>
+
+              <a href="#cta-signup" class="btn btn-primary" data-choose-role="student">Start Your Student Profile</a>
+            </div>
+
+            <div class="audience-card-preview">
+              <div class="preview-card-header">
+                <span>Student Copilot View</span>
+                <span class="badge badge-accent">3 New Matches</span>
+              </div>
+              <div class="preview-list">
+                <div class="preview-item">
+                  <div>
+                    <strong>Product Design Intern</strong>
+                    <span>Canvasly Studio · Hybrid</span>
+                  </div>
+                  <span class="match-pill">92% Fit</span>
+                </div>
+                <div class="preview-item">
+                  <div>
+                    <strong>Junior Frontend Developer</strong>
+                    <span>Brightleaf Tech · Remote</span>
+                  </div>
+                  <span class="match-pill">89% Fit</span>
+                </div>
+                <div class="preview-item">
+                  <div>
+                    <strong>Data Analytics Intern</strong>
+                    <span>Harbor Metrics · Paid</span>
+                  </div>
+                  <span class="match-pill">85% Fit</span>
+                </div>
+              </div>
+              <div class="preview-footer-note">
+                Next action: 15-min mock portfolio review scheduled for Thursday
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Industry Experts -->
+        <div id="panel-expert" role="tabpanel" aria-labelledby="tab-expert" class="audience-panel" hidden>
+          <div class="audience-grid">
+            <div class="audience-copy">
+              <span class="badge badge-accent">Mentors, Engineers &amp; Recruiters</span>
+              <h3>Discover high-potential talent faster—and mentor on your own schedule.</h3>
+              <p>
+                Skip the noise of 800 identical resumes. Career Copilot pre-maps candidate skills, surfaces verified
+                project proof, and lets you mentor or hire emerging talent with zero administrative friction.
+              </p>
+
+              <ul class="benefit-list">
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Skill-verified shortlists ranked by real project evidence and role fit</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Structured 20-minute async resume reviews or live mentor office hours</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Post internships or junior roles directly to qualified, prepared candidates</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Build your engineering brand and refer standout mentees to open roles</span>
+                </li>
+              </ul>
+
+              <a href="#cta-signup" class="btn btn-primary" data-choose-role="expert">Join as Expert or Hiring
+                Partner</a>
+            </div>
+
+            <div class="audience-card-preview">
+              <div class="preview-card-header">
+                <span>Expert Shortlist Console</span>
+                <span class="badge badge-primary">Pre-Vetted</span>
+              </div>
+              <div class="preview-list">
+                <div class="preview-item">
+                  <div>
+                    <strong>Aarav M. · CS Senior</strong>
+                    <span>Python, PyTorch, FastAPI · 2 shipped apps</span>
+                  </div>
+                  <span class="match-pill">95% Fit</span>
+                </div>
+                <div class="preview-item">
+                  <div>
+                    <strong>Maya R. · HCI Grad</strong>
+                    <span>Figma, Design Systems, React</span>
+                  </div>
+                  <span class="match-pill">91% Fit</span>
+                </div>
+                <div class="preview-item">
+                  <div>
+                    <strong>Liam K. · Data Junior</strong>
+                    <span>SQL, dbt, Tableau · Case Portfolio</span>
+                  </div>
+                  <span class="match-pill">88% Fit</span>
+                </div>
+              </div>
+              <div class="preview-footer-note">
+                2 candidates requested a 15-min portfolio review this week
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Interactive AI Showcase -->
+    <section class="ai-showcase section" id="ai-showcase" aria-labelledby="showcase-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Interactive Demo</p>
+          <h2 id="showcase-heading" class="section-title">Test the AI skill matcher right here</h2>
+          <p class="section-desc">
+            Paste your skills or click a preset below to preview how Career Copilot scores role fit and spots gaps
+            (powered by local sample data).
+          </p>
+        </div>
+
+        <div class="showcase-shell reveal">
+          <div class="showcase-input-pane">
+            <div class="showcase-form-group">
+              <label for="skills-input" class="input-label">Your skills, tools, or coursework</label>
+              <textarea id="skills-input" class="skills-textarea" rows="3"
+                placeholder="e.g. Python, SQL, Machine Learning, Pandas, Git">Python, SQL, Machine Learning, FastAPI, Git</textarea>
+              <p class="input-hint">Separate skills with commas. Try adding or removing keywords.</p>
+            </div>
+
+            <div class="preset-group">
+              <span class="preset-label">Quick presets:</span>
+              <div class="preset-chips">
+                <button type="button" class="chip-btn is-active"
+                  data-preset="Python, SQL, Machine Learning, FastAPI, Git">AI &amp; Data</button>
+                <button type="button" class="chip-btn"
+                  data-preset="React, TypeScript, CSS, HTML, Accessibility">Frontend Dev</button>
+                <button type="button" class="chip-btn"
+                  data-preset="Figma, User Research, Wireframing, Prototyping, Analytics">Product Design</button>
+                <button type="button" class="chip-btn"
+                  data-preset="Node.js, PostgreSQL, Docker, REST APIs, Linux">Backend &amp; Cloud</button>
+              </div>
+            </div>
+
+            <div class="showcase-controls">
+              <div class="filter-group" role="group" aria-label="Filter by role level">
+                <button type="button" class="filter-pill is-active" data-level="all">All Roles</button>
+                <button type="button" class="filter-pill" data-level="Internship">Internships</button>
+                <button type="button" class="filter-pill" data-level="Entry-Level">Entry-Level</button>
+              </div>
+
+              <button type="button" class="btn btn-primary" id="analyze-skills-btn">
+                Analyze Matches
+              </button>
+            </div>
+          </div>
+
+          <div class="showcase-results-pane" aria-live="polite">
+            <div class="results-header">
+              <div>
+                <h3 class="results-title">Matched Opportunities</h3>
+                <p class="results-subtitle" id="match-summary">Showing top matches based on 5 detected skills (mock
+                  preview).</p>
+              </div>
+              <span class="demo-tag">Sample Data</span>
+            </div>
+
+            <div class="match-results-list" id="match-results-list">
+              <!-- Populated by js/main.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Testimonials Carousel -->
+    <section class="testimonials section section-alt" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <p class="section-kicker">Community Stories</p>
+            <h2 id="testimonials-heading" class="section-title">Trusted by ambitious students and mentors</h2>
+            <p class="placeholder-note">Sample placeholder quotes for demonstration.</p>
+          </div>
+
+          <div class="slider-controls">
+            <button type="button" class="slider-btn" id="testimonial-prev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 20 20" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path fill-rule="evenodd"
+                  d="M12.79 5.23a.75.75 0 01-.02 1.06L8.832 10l3.938 3.71a.75.75 0 11-1.04 1.08l-4.5-4.25a.75.75 0 010-1.08l4.5-4.25a.75.75 0 011.06.02z"
+                  clip-rule="evenodd" />
+              </svg>
+            </button>
+            <button type="button" class="slider-btn" id="testimonial-next" aria-label="Next testimonial">
+              <svg viewBox="0 0 20 20" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path fill-rule="evenodd"
+                  d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z"
+                  clip-rule="evenodd" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="slider-viewport reveal" id="testimonial-slider" role="region" aria-roledescription="carousel"
+          aria-label="Testimonials">
+          <div class="slider-track" id="testimonial-track">
+            <article class="testimonial-card">
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <blockquote>
+                I stopped sending 80 blind applications a week. Career Copilot showed me I was one SQL project away from
+                a 90%+ match—and connected me with a mentor who reviewed my repo before interviews.
+              </blockquote>
+              <footer class="testimonial-author">
+                <img src="assets/avatar-1.svg" alt="Portrait illustration of Priya Nair" width="48" height="48">
+                <div>
+                  <cite>Priya Nair</cite>
+                  <span>Data Science Intern · Class of 2026</span>
+                </div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <blockquote>
+                As an engineering manager, screening intern resumes used to take hours. Seeing candidates ranked by
+                actual shipped projects and skill fit made our summer hiring twice as fast.
+              </blockquote>
+              <footer class="testimonial-author">
+                <img src="assets/avatar-2.svg" alt="Portrait illustration of Elena Vance" width="48" height="48">
+                <div>
+                  <cite>Elena Vance</cite>
+                  <span>Staff ML Engineer &amp; Mentor</span>
+                </div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <blockquote>
+                The mock interview rubric caught how vague my behavioral stories sounded. Two practice rounds later, I
+                felt genuinely prepared for my first frontend developer panel.
+              </blockquote>
+              <footer class="testimonial-author">
+                <img src="assets/avatar-3.svg" alt="Portrait illustration of Marcus Chen" width="48" height="48">
+                <div>
+                  <cite>Marcus Chen</cite>
+                  <span>Junior Frontend Engineer</span>
+                </div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <blockquote>
+                Mentoring on Career Copilot takes 30 minutes a week, and students arrive with focused questions because
+                the AI already handled baseline resume formatting.
+              </blockquote>
+              <footer class="testimonial-author">
+                <img src="assets/avatar-4.svg" alt="Portrait illustration of Sofia Alvarez" width="48" height="48">
+                <div>
+                  <cite>Sofia Alvarez</cite>
+                  <span>Senior Product Designer &amp; Mentor</span>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+
+        <div class="slider-dots" id="testimonial-dots" role="tablist" aria-label="Choose testimonial slide">
+          <!-- Populated / synced by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ Accordion -->
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Questions &amp; Answers</p>
+          <h2 id="faq-heading" class="section-title">Frequently asked questions</h2>
+          <p class="section-desc">
+            Clear answers for students exploring opportunities and experts looking to mentor or hire.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" id="faq-list">
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>Is Career Copilot free for students?</span>
+                <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor" width="20" height="20"
+                  aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                    clip-rule="evenodd" />
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1">
+              <p>Yes. Core features—including AI resume analysis, smart internship matching, skill-gap detection, and
+                the application tracker—are designed to be free for students and recent graduates.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2"
+                id="faq-btn-2">
+                <span>How does the AI skill-gap and match scoring work?</span>
+                <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor" width="20" height="20"
+                  aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                    clip-rule="evenodd" />
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>Instead of simple keyword counting, Career Copilot compares your projects, coursework, and tools
+                against structured role competencies—showing which requirements you already satisfy and the 1–2 missing
+                skills worth learning next.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3"
+                id="faq-btn-3">
+                <span>How are industry mentors and recruiters vetted?</span>
+                <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor" width="20" height="20"
+                  aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                    clip-rule="evenodd" />
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Every mentor and hiring partner verifies their work domain and professional profile before hosting
+                portfolio reviews or posting roles, ensuring guidance comes from real practitioners.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4"
+                id="faq-btn-4">
+                <span>How much time does mentoring require?</span>
+                <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor" width="20" height="20"
+                  aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                    clip-rule="evenodd" />
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>Experts choose their own cadence—from reviewing two resumes asynchronously per month to hosting a
+                weekly 30-minute office hour slot for mock interviews.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5"
+                id="faq-btn-5">
+                <span>What kinds of opportunities are featured?</span>
+                <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor" width="20" height="20"
+                  aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                    clip-rule="evenodd" />
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>We focus on paid internships, co-ops, and entry-level roles across software engineering, AI/ML, data
+                analytics, product management, and UX design.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6"
+                id="faq-btn-6">
+                <span>Does this static preview submit or store my personal data?</span>
+                <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor" width="20" height="20"
+                  aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                    clip-rule="evenodd" />
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-6" class="faq-panel" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>No. This landing page runs 100% locally in your browser with sample data and front-end validation
+                only—nothing is transmitted to external servers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Final CTA Banner -->
+    <section class="cta-banner section" id="cta-signup" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-copy">
+            <p class="section-kicker">Early Access</p>
+            <h2 id="cta-heading" class="cta-title">Ready to accelerate your next career move?</h2>
+            <p class="cta-desc">
+              Join the Career Copilot preview list as a student seeking opportunities or an industry expert ready to
+              guide emerging talent.
+            </p>
+          </div>
+
+          <form class="signup-form" id="signup-form" novalidate>
+            <div class="role-toggle-group" role="radiogroup" aria-label="Select your role">
+              <label class="role-radio">
+                <input type="radio" name="user-role" value="student" checked>
+                <span>I’m a Student</span>
+              </label>
+              <label class="role-radio">
+                <input type="radio" name="user-role" value="expert">
+                <span>I’m an Industry Expert</span>
+              </label>
+            </div>
+
+            <div class="email-row">
+              <label for="cta-email" class="sr-only">Email address</label>
+              <input type="email" id="cta-email" name="email" class="email-input"
+                placeholder="you@university.edu or work@company.com" autocomplete="email"
+                aria-describedby="email-feedback">
+              <button type="submit" class="btn btn-primary btn-lg">Get Early Access</button>
+            </div>
+
+            <div id="email-feedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand" aria-label="Career Copilot Home">
+            <img src="assets/favicon.svg" alt="" width="32" height="32" class="brand-icon">
+            <span class="brand-name">Career <span>Copilot</span></span>
+          </a>
+          <p class="footer-tagline">
+            AI-powered internships, entry-level job matching, and expert mentorship built for the next generation of
+            builders.
+          </p>
+          <div class="social-links" aria-label="Social links">
+            <a href="#top" class="social-link" aria-label="Career Copilot on GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path fill-rule="evenodd"
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                  clip-rule="evenodd" />
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="Career Copilot on LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="Career Copilot on X">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Platform</h3>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#ai-showcase">AI Match Demo</a></li>
+            <li><a href="#cta-signup">Early Access</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Audiences</h3>
+          <ul class="footer-links">
+            <li><a href="#audience" data-nav-audience="student">For Students</a></li>
+            <li><a href="#audience" data-nav-audience="expert">For Industry Experts</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="#ai-showcase">Skill Gap Explorer</a></li>
+            <li><a href="#features">Resume Checklist</a></li>
+            <li><a href="#faq">Privacy Promise</a></li>
+            <li><a href="#cta-signup">Contact Preview</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Career Copilot. Static concept page with placeholder metrics and mock demo data.</p>
+        <p>Built with semantic HTML5, CSS3 &amp; vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightweight Login Preview Modal -->
+  <dialog id="login-modal" class="cc-modal" aria-labelledby="login-modal-title">
+    <div class="cc-modal-card">
+      <div class="cc-modal-header">
+        <h2 id="login-modal-title">Welcome back to Career Copilot</h2>
+        <button type="button" class="modal-close" id="close-login-modal" aria-label="Close login modal">
+          <svg viewBox="0 0 20 20" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path
+              d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" />
+          </svg>
+        </button>
+      </div>
+      <p class="cc-modal-note">
+        This is a static front-end preview. Enter any email below to test validation, or close to explore the AI skill
+        matcher.
+      </p>
+      <form id="modal-login-form" class="modal-form" novalidate>
+        <div class="modal-field">
+          <label for="modal-email">Email address</label>
+          <input type="email" id="modal-email" placeholder="alex@university.edu" autocomplete="email">
+        </div>
+        <div class="modal-field">
+          <label for="modal-password">Password</label>
+          <input type="password" id="modal-password" placeholder="Enter any 6+ characters">
+        </div>
+        <div id="modal-feedback" class="form-feedback" aria-live="polite"></div>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Preview Sign In</button>
+          <button type="button" class="btn btn-ghost" id="modal-cancel-btn">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
